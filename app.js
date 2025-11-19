@@ -3,12 +3,14 @@ const express = require("express");
 
 const app = express();
 
+app.set("view engine","ejs")
+
 app.get('/', (req, res) => {
-res.send("<h1>home  Page  </h1>")
+res.render("home.ejs")
  });
 
 app.get("/about", (req, res) =>{
-  res.send("About Page hello world");
+ res.render("about.ejs")
 });
  
 app.get("/contact",(req,res) =>{
