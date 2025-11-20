@@ -4,13 +4,13 @@ const express = require("express");
 const app = express();
 
 app.set("view engine","ejs")
-
+const name = "sushil"
 app.get('/', (req, res) => {
-res.render("home.ejs")
+res.render("home",{name:name})
  });
 
 app.get("/about", (req, res) =>{
- res.render("about.ejs")
+ res.render("about",{FirstName:"sushil"})
 });
  
 app.get("/contact",(req,res) =>{
